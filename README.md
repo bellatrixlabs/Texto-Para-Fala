@@ -7,6 +7,9 @@ O aplicativo funciona basicamente assim:
 
 Usuário insere texto, palavras ou frases → o que foi inserido é lido em voz alta.
 
+Inclui:
+
+- 13 idiomas 
 
 
 ## Bibliotecas 
