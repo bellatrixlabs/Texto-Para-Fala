@@ -5,7 +5,7 @@ Um aplicativo para leitura de frases, textos e livros.
 
 O aplicativo funciona basicamente assim:
 
-Usuário insere texto, palavras ou frases, o que foi inserido é lido em voz alta.
+Usuário insere texto, palavras ou frases → o que foi inserido é lido em voz alta.
 
 
 
