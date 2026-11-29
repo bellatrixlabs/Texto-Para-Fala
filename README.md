@@ -9,7 +9,7 @@ Usuário insere texto, palavras ou frases → o que foi inserido é lido em voz 
 
 Inclui:
 
-- 13 idiomas 
+- **13 idiomas**
 
 
 ## Bibliotecas 
