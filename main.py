@@ -4,6 +4,7 @@ from rich.console import Console
 from rich.panel import Panel
 from rich.rule import Rule
 
+
 console = Console()
 
 
@@ -43,7 +44,7 @@ def linguagem_ingles():
             time.sleep(1)
 
         if traduzir == "q":
-            console.print("[red]>>> Saindo...[/red]")
+            print("Saindo...")
             time.sleep(1)
             print("\033c", end="")
 
@@ -58,7 +59,7 @@ def linguagem_ingles():
             console.print("[red]>>> Campo vazio...[/red]")
 
         else:
-            console.print("[green]>>> Feito com sucesso.[/green]\n")
+            console.print("[green]Feito com sucesso.[/green]\n")
 
 
 def linguagem_portugues():
@@ -79,7 +80,7 @@ def linguagem_portugues():
             time.sleep(1)
 
         if traduzir == "q":
-            console.print("[red]>>> Saindo...[/red]")
+            print("Saindo...")
             time.sleep(1)
             print("\033c", end="")
 
@@ -94,7 +95,7 @@ def linguagem_portugues():
             console.print("[red]>>> Campo vazio...[/red]")
 
         else:
-            console.print("[green]>>> Feito com sucesso.[/green]\n")
+            console.print("[green]Feito com sucesso.[/green]\n")
 
 
 def linguagem_espanhol():
@@ -115,7 +116,7 @@ def linguagem_espanhol():
             time.sleep(1)
 
         if traduzir == "q":
-            console.print("[red]>>> Saindo...[/red]")
+            print("Saindo...")
             time.sleep(1)
             print("\033c", end="")
 
@@ -130,7 +131,7 @@ def linguagem_espanhol():
             console.print("[red]>>> Campo vazio...[/red]")
 
         else:
-            console.print("[green]>>> Feito com sucesso.[/green]\n")
+            console.print("[green]Feito com sucesso.[/green]\n")
 
 
 def linguagem_frances():
@@ -151,7 +152,7 @@ def linguagem_frances():
             time.sleep(1)
 
         if traduzir == "q":
-            console.print("[red]>>> Saindo...[/red]")
+            print("Saindo...")
             time.sleep(1)
             print("\033c", end="")
 
@@ -166,7 +167,7 @@ def linguagem_frances():
             console.print("[red]>>> Campo vazio...[/red]")
 
         else:
-            console.print("[green]>>> Feito com sucesso.[/green]\n")
+            console.print("[green]Feito com sucesso.[/green]\n")
 
 
 def linguagem_chines():
@@ -187,7 +188,7 @@ def linguagem_chines():
             time.sleep(1)
 
         if traduzir == "q":
-            console.print("[red]>>> Saindo...[/red]")
+            print("Saindo...")
             time.sleep(1)
             print("\033c", end="")
 
@@ -202,7 +203,7 @@ def linguagem_chines():
             console.print("[red]>>> Campo vazio...[/red]")
 
         else:
-            console.print("[green]>>> Feito com sucesso.[/green]\n")
+            console.print("[green]Feito com sucesso.[/green]\n")
 
 
 def linguagem_italiano():
@@ -223,7 +224,7 @@ def linguagem_italiano():
             time.sleep(1)
 
         if traduzir == "q":
-            console.print("[red]>>> Saindo...[/red]")
+            print("Saindo...")
             time.sleep(1)
             print("\033c", end="")
 
@@ -238,7 +239,7 @@ def linguagem_italiano():
             console.print("[red]>>> Campo vazio...[/red]")
 
         else:
-            console.print("[green]>>> Feito com sucesso.[/green]\n")
+            console.print("[green]Feito com sucesso.[/green]\n")
 
 
 def linguagem_sueco():
@@ -259,7 +260,7 @@ def linguagem_sueco():
             time.sleep(1)
 
         if traduzir == "q":
-            console.print("[red]>>> Saindo...[/red]")
+            print("Saindo...")
             time.sleep(1)
             print("\033c", end="")
 
@@ -274,7 +275,7 @@ def linguagem_sueco():
             console.print("[red]>>> Campo vazio...[/red]")
 
         else:
-            console.print("[green]>>> Feito com sucesso.[/green]\n")
+            console.print("[green]Feito com sucesso.[/green]\n")
 
 
 def linguagem_japones():
@@ -295,7 +296,7 @@ def linguagem_japones():
             time.sleep(1)
 
         if traduzir == "q":
-            console.print("[red]>>> Saindo...[/red]")
+            print("Saindo...")
             time.sleep(1)
             print("\033c", end="")
 
@@ -310,7 +311,7 @@ def linguagem_japones():
             console.print("[red]>>> Campo vazio...[/red]")
 
         else:
-            console.print("[green]>>> Feito com sucesso.[/green]\n")
+            console.print("[green]Feito com sucesso.[/green]\n")
 
 
 def linguagem_polones():
@@ -331,7 +332,7 @@ def linguagem_polones():
             time.sleep(1)
 
         if traduzir == "q":
-            console.print("[red]>>> Saindo...[/red]")
+            print("Saindo...")
             time.sleep(1)
             print("\033c", end="")
 
@@ -346,7 +347,7 @@ def linguagem_polones():
             console.print("[red]>>> Campo vazio...[/red]")
 
         else:
-            console.print("[green]>>> Feito com sucesso.[/green]\n")
+            console.print("[green]Feito com sucesso.[/green]\n")
 
 
 def linguagem_arabe():
@@ -367,7 +368,7 @@ def linguagem_arabe():
             time.sleep(1)
 
         if traduzir == "q":
-            console.print("[red]>>> Saindo...[/red]")
+            print("Saindo...")
             time.sleep(1)
             print("\033c", end="")
 
@@ -382,7 +383,7 @@ def linguagem_arabe():
             console.print("[red]>>> Campo vazio...[/red]")
 
         else:
-            console.print("[green]>>> Feito com sucesso.[/green]\n")
+            console.print("[green]Feito com sucesso.[/green]\n")
 
 
 def linguagem_russo():
@@ -403,7 +404,7 @@ def linguagem_russo():
             time.sleep(1)
 
         if traduzir == "q":
-            console.print("[red]>>> Saindo...[/red]")
+            print("Saindo...")
             time.sleep(1)
             print("\033c", end="")
 
@@ -418,7 +419,7 @@ def linguagem_russo():
             console.print("[red]>>> Campo vazio...[/red]")
 
         else:
-            console.print("[green]>>> Feito com sucesso.[/green]\n")
+            console.print("[green]Feito com sucesso.[/green]\n")
 
 
 def linguagem_holandes():
@@ -439,7 +440,7 @@ def linguagem_holandes():
             time.sleep(1)
 
         if traduzir == "q":
-            console.print("[red]>>> Saindo...[/red]")
+            print("Saindo...")
             time.sleep(1)
             print("\033c", end="")
 
@@ -454,7 +455,7 @@ def linguagem_holandes():
             console.print("[red]>>> Campo vazio...[/red]")
 
         else:
-            console.print("[green]>>> Feito com sucesso.[/green]\n")
+            console.print("[green]Feito com sucesso.[/green]\n")
 
 
 def linguagem_turco():
@@ -475,7 +476,7 @@ def linguagem_turco():
             time.sleep(1)
 
         if traduzir == "q":
-            console.print("[red]>>> Saindo...[/red]")
+            print("Saindo...")
             time.sleep(1)
             print("\033c", end="")
 
@@ -490,7 +491,7 @@ def linguagem_turco():
             console.print("[red]>>> Campo vazio...[/red]")
 
         else:
-            console.print("[green]>>> Feito com sucesso.[/green]\n")
+            console.print("[green]Feito com sucesso.[/green]\n")
 
 
 while True:
