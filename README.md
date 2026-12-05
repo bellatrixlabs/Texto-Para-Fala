@@ -10,7 +10,7 @@ O aplicativo funciona basicamente assim:
 Inclui:
 
 - **13 idiomas**
-
+- **Leitura em voz alta**
 
 ## Bibliotecas 
 
